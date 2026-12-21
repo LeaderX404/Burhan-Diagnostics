@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: Apache-2.0
+# نقطة الاستيراد الوحيدة للحزمة.
+استورد "وحدات/سجل.burhan"
