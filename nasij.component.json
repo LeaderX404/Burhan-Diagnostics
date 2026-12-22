@@ -1,0 +1,18 @@
+{
+  "schema": "nasij.declaration.v1",
+  "id": "diagnostics",
+  "kind": "library",
+  "status": "preview",
+  "provides": [
+    "diagnostics-library"
+  ],
+  "requires": [
+    {
+      "capability": "diagnostic-write",
+      "provider": "burhan",
+      "relation": "build",
+      "revision": ""
+    }
+  ],
+  "proof_path": "README.md"
+}
